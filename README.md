@@ -1,15 +1,29 @@
-# Open-Source-Draftv2.0
-Open Source Draft v2.0: Abundant Earth 🌍Currency-free Global Constitution inspired by Vasudhaiva Kutumbakam &amp; RBE. From v1.0 feedback: AI resource allocation, sustainability trust, open governance. Pilot: Sandhikharka Summit 2026.�Vision: Abundance > Scarcity. No borders/money/weapons. SDG-aligned for future generations.
 # Abundant Earth: Open Source Draft v2.0 🌍
 
-[![Stars](https://img.shields.io/github/stars/Maslam-art/Open-Source-Draftv2.0)] [![License: CC-BY-SA-4.0](https://img.shields.io/badge/License-CC--BY--SA--4.0-lightgrey.svg)] [![Translation](https://img.shields.io/badge/Translations-Hindi%2C%20Nepali%2C%20Multi-blue.svg)]
+An evolving proposal for a currency-free global framework, inspired by **Vasudhaiva Kutumbakam** and resource-based economics (RBE).
 
-**Currency-free Global Constitution inspired by Vasudhaiva Kutumbakam & Resource-Based Economy (RBE).** From v1.0 feedback: AI resource allocation, Sustainability Trust, open governance. Pilot: Sandhikharka Summit 2026.[conversation_history:45]
+> **Status:** This is a draft for discussion. “v2.0” identifies a draft iteration; this repository has no published release or version tag.
+
+The ideas here are proposals, not an adopted constitution or an operating program. This repository does not implement a global resource inventory, AI resource allocation, or a voting system.
 
 ## Vision
-Abundance > Scarcity. No borders/money/weapons. SDG-aligned for future generations.
 
-## Key Articles
-- **Article 1: Resource Declaration** – AI global inventory of Earth's resources.
-- **Article 2: Sustainability Trust** – Protect for future generations.
-- **Article 3: Community Governance** – Open-source voting.
+The draft expresses its aspiration as **“Abundance > Scarcity”** and explores global cooperation, sustainability, and stewardship for future generations.
+
+## Draft themes
+
+- **Resource declaration:** Explore how transparent information about resources could support fair and sustainable planning.
+- **Sustainability trust:** Consider ways to steward resources for future generations.
+- **Community governance:** Explore inclusive and accountable participation in decisions.
+
+AI-assisted resource coordination and open-source voting are discussion topics, not implemented mechanisms.
+
+## Contributing
+
+Open an issue to suggest a change or raise a question. For proposed text, submit a pull request and explain the rationale, assumptions, and possible impacts. Please distinguish verified facts from proposals, and avoid presenting an idea as community consensus unless that consensus has been documented.
+
+Useful review questions include: Who participates and how? How are decisions made accountable? What rights, privacy, and safeguards are needed? How would a proposal work in practice?
+
+## Licensing
+
+There is no `LICENSE` file in this repository yet, so reuse terms have not been declared. A license should be chosen and added before reuse is invited.
